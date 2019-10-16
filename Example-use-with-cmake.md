@@ -1,5 +1,5 @@
 ```cmake
-# CMakeList.txt
+# CMakeLists.txt
 project(myNbApp)
 cmake_minimum_required(VERSION 3.1)
 
