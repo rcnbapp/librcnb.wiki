@@ -1,7 +1,7 @@
 ## Archlinux
 
-0. Add [archlinuxcn](https://www.archlinuxcn.org/archlinux-cn-repo-and-mirror/) mirror source and `sudo pacman -Syu`
-1. `sudo pacman -S librcnb`
+0. librcnb is now available on [aur](https://aur.archlinux.org/packages/librcnb/)
+1. Install it with your favorite aur client: e.g. `sudo yay -S librcnb`
 
 ## Build from source
 
