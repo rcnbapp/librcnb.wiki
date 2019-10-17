@@ -1,7 +1,7 @@
 ## Archlinux
 
 0. librcnb is now available on [aur](https://aur.archlinux.org/packages/librcnb/)
-1. Install it with your favorite aur client: e.g. `sudo yay -S librcnb`
+1. Install it with your favorite aur client: e.g. `yay -S librcnb`
 
 ## Build from source
 
